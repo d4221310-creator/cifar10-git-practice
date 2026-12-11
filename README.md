@@ -57,6 +57,8 @@ Notebook 原代码用整数除法显示总准确率，因此其总览输出为 5
 
 单图示例是测试图 0，真实类别 `cat` 从原预测 `cat` 变为 `ship`，交叉熵从 0.5374 升至 1.5678。Notebook 记录了完整输出，实验记录单解释了两个误判率分母，并附前后对照图。
 
+随机方向把 17 张原本判对的图改错，也把 21 张原本判错的图改对，所以总正确数净增 4 张。比较攻击对原本判对样本的影响时，梯度方向的误判率是 90.61%，随机方向是 2.96%。
+
 - [cifar10_fgsm.ipynb](cifar10_fgsm.ipynb)
 - [fgsm_record.md](fgsm_record.md)
 - [fgsm_comparison.png](fgsm_comparison.png)
