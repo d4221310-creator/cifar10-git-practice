@@ -1,0 +1,83 @@
+{
+  "gradient_shape": [
+    1,
+    3,
+    32,
+    32
+  ],
+  "original_correct": 575,
+  "budgets": {
+    "0": {
+      "epsilon_255": 0,
+      "correct": 575,
+      "total": 1000,
+      "accuracy_percent": 57.5,
+      "original_correct": 575,
+      "original_correct_flipped": 0,
+      "misclassification_rate_percent": 0.0,
+      "originally_wrong_corrected": 0
+    },
+    "0.00784313725490196": {
+      "epsilon_255": 2.0,
+      "correct": 326,
+      "total": 1000,
+      "accuracy_percent": 32.6,
+      "original_correct": 575,
+      "original_correct_flipped": 249,
+      "misclassification_rate_percent": 43.30434782608695,
+      "originally_wrong_corrected": 0
+    },
+    "0.01568627450980392": {
+      "epsilon_255": 4.0,
+      "correct": 185,
+      "total": 1000,
+      "accuracy_percent": 18.5,
+      "original_correct": 575,
+      "original_correct_flipped": 390,
+      "misclassification_rate_percent": 67.82608695652173,
+      "originally_wrong_corrected": 0
+    },
+    "0.03137254901960784": {
+      "epsilon_255": 8.0,
+      "correct": 54,
+      "total": 1000,
+      "accuracy_percent": 5.4,
+      "original_correct": 575,
+      "original_correct_flipped": 521,
+      "misclassification_rate_percent": 90.6086956521739,
+      "originally_wrong_corrected": 0
+    }
+  },
+  "random_8_255": {
+    "correct": 579,
+    "total": 1000,
+    "accuracy_percent": 57.9,
+    "original_correct": 575,
+    "original_correct_flipped": 17,
+    "misclassification_rate_percent": 2.9565217391304346,
+    "originally_wrong_corrected": 21
+  },
+  "demo": {
+    "test_image_index": 0,
+    "true_class": "cat",
+    "original_prediction": "cat",
+    "original_cross_entropy": 0.5373791456222534,
+    "fgsm_prediction": "ship",
+    "fgsm_cross_entropy": 1.567804217338562,
+    "gradient_shape": [
+      1,
+      3,
+      32,
+      32
+    ],
+    "epsilon_255": 8,
+    "actual_max_delta_255": 8.00000712275505
+  },
+  "still_correct_example": {
+    "test_image_index": 13,
+    "true_class": "horse",
+    "prediction_after_fgsm_8_255": "horse",
+    "original_cross_entropy": 0.03939305618405342,
+    "fgsm_cross_entropy": 1.319817066192627
+  }
+}
